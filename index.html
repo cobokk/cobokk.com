@@ -585,6 +585,7 @@
             color: var(--primary);
             width: 20px; height: 20px;
             margin-right: 15px;
+            flex-shrink: 0;
         }
 
         /* Testimonials */
@@ -768,13 +769,13 @@
         <div class="container">
             <div class="hero-content">
                 <div class="hero-logo" style="margin-bottom: 1rem;">
-                    <img src="ic_logo.png" alt="Icone Cobokk" style="height: 55px; width: auto; filter: brightness(0) invert(1);">
+                    <img src="ic_logo_dark_white.png" alt="Icone Cobokk" style="height: 55px; width: auto;">
                 </div>
                 <h1>Plus qu'un trajet,<br>une <span>belle rencontre.</span></h1>
                 <p>Partagez vos trajets, voyagez moins cher et rencontrez de nouvelles personnes partout au Sénégal.</p>
                 <div class="store-buttons" style="margin-top: 2rem;">
-                    <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store" class="store-btn"></a>
-                    <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" class="store-btn"></a>
+                    <a href="https://apps.apple.com/app/id6820688283" target="_blank" rel="noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store" class="store-btn"></a>
+                    <a href="https://play.google.com/store/apps/details?id=com.amanamobility.cobokk" target="_blank" rel="noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" class="store-btn"></a>
                 </div>
             </div>
         </div>
@@ -910,8 +911,8 @@
                 </ul>
 
                 <div class="store-buttons">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store" class="store-btn">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" class="store-btn">
+                    <a href="https://apps.apple.com/app/id6820688283" target="_blank" rel="noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store" class="store-btn"></a>
+                    <a href="https://play.google.com/store/apps/details?id=com.amanamobility.cobokk" target="_blank" rel="noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" class="store-btn"></a>
                 </div>
             </div>
             <div class="app-mockups">
@@ -921,26 +922,34 @@
     </section>
 
     <!-- CTA Section -->
-    <section class="cta-section container">
+    <section class="cta-section container" id="conducteurs">
         <div class="cta-card">
             <div class="cta-image"></div>
             <div class="cta-content">
-                <div class="section-subtitle">CONDUCTEURS</div>
-                <h2 class="section-title">Vous avez une voiture ?<br>Publiez vos trajets !</h2>
-                <p style="color: var(--text-gray); margin-top: 1rem;">En quelques minutes, proposez vos trajets, remplissez vos places et gagnez un petit revenu tout en rendant service.</p>
+                <div class="section-subtitle">PARTICULIERS · CHAUFFEURS · PROS</div>
+                <h2 class="section-title">Vous êtes un particulier, chauffeur ou avez une voiture à disposition ?</h2>
+                <p style="color: var(--primary); font-weight: 700; font-size: 1.15rem; margin-top: 0.75rem;">Pourquoi ne pas essayer Cobokk ?</p>
+                <p style="color: var(--text-gray); margin-top: 0.75rem;">
+                    Vous faites de longues distances seul ? Vous allez rendre visite à votre famille ou partez pour un petit voyage hors de Dakar ?
+                    <strong>Gagnez de l'argent sans changer votre activité</strong> : partagez vos places vides sur vos trajets habituels ou occasionnels.
+                </p>
                 
                 <div class="cta-features">
                     <div class="cta-feature">
-                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg> Simple et rapide
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span><strong>Sans changer vos habitudes :</strong> publiez votre trajet en 2 minutes quand vous prenez la route.</span>
                     </div>
                     <div class="cta-feature">
-                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg> Gagnez un revenu
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span><strong>Rentabilisez vos trajets :</strong> amortissez carburant et péage ou générez un revenu complémentaire.</span>
                     </div>
                     <div class="cta-feature">
-                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg> Rencontrez de nouvelles personnes
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                        <span><strong>Vous gardez le contrôle :</strong> fixez votre tarif par place, vos arrêts et le nombre de passagers.</span>
                     </div>
                     <div class="cta-feature">
-                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg> Voyagez en toute sécurité
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        <span><strong>Voyagez serein :</strong> profils vérifiés et paiements sécurisés (Wave, Orange Money ou espèces).</span>
                     </div>
                 </div>
                 
@@ -997,7 +1006,7 @@
     <!-- Footer -->
     <footer id="contact">
         <div class="footer-logo">
-            <img src="ic_logo.png" alt="Icone Cobokk" style="height: 30px; width: auto; filter: brightness(0) invert(1); margin-bottom: 5px;">
+            <img src="ic_logo_dark_white.png" alt="Icone Cobokk" style="height: 30px; width: auto; margin-bottom: 5px;">
             <div class="footer-tagline">La route, ça se partage.</div>
         </div>
         <div class="footer-links">
@@ -1005,6 +1014,7 @@
             <a href="#comment-ca-marche">Comment ça marche</a>
             <a href="#services">Nos services</a>
             <a href="#a-propos">À propos</a>
+            <a href="terms.html">Conditions générales</a>
             <a href="privacy.html">Politique de confidentialité</a>
             <a href="#contact">Contact</a>
         </div>
